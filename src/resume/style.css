@@ -253,8 +253,14 @@ a:hover {
     margin-top: var(--s2);
 }
 
+/* Nothing in a bullet may be positioned. Chrome paints positioned boxes in a
+   later pass than normal flow, and the PDF's text follows paint order, so a
+   `position: relative` li put every bullet on a page after every job header
+   on it. Parsers that read in stream order (pypdf, so likely some ATS) then
+   saw both page-one headers stacked and all their bullets below, and could
+   credit Compass work to Butterfly. The dash is an inline-block pulled into
+   the padding instead: 7px dash + 9px gap = the 16px hanging indent. */
 .bullets li {
-    position: relative;
     padding-left: 16px;
     max-width: var(--measure);
     color: var(--body);
@@ -265,11 +271,12 @@ a:hover {
 }
 .bullets li::before {
     content: '';
-    position: absolute;
-    left: 0;
-    top: 0.62em;
+    display: inline-block;
     width: 7px;
     height: 1px;
+    margin-left: -16px;
+    margin-right: 9px;
+    vertical-align: middle;
     background: var(--faint);
 }
 
