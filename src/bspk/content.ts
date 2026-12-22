@@ -69,6 +69,7 @@ const content: BspkContent = {
             label: 'Angular code',
             url: 'https://github.com/iambriansreed/bspk-ui-ngx',
         },
+        { label: 'ptrn, its successor', url: 'https://ptrn.iambrian.com' },
     ],
 
     sections: [
@@ -263,7 +264,7 @@ const content: BspkContent = {
             id: 'whats-next',
             heading: "What's next",
             body: [
-                "I'm building the next one. pttrn is a fork of BSPK, de-branded and consolidated into one workspace, and it's where the list above is being worked through. It isn't ready to show yet, and I'd rather point at it when it is. What it does have already is an MCP server, a Figma plugin that exports stylesheets directly, and a new design-system base, the [U.S. Web Design System (USWDS)](https://designsystem.digital.gov/).",
+                "The next one is out. [ptrn](https://ptrn.iambrian.com) is built from BSPK, de-branded, consolidated into one workspace and moved onto the [U.S. Web Design System (USWDS)](https://designsystem.digital.gov/). Several items from the list above are in it: web components beside the React ones, accessibility checks in CI across every theme in light and dark, and an MCP server that gives AI coding tools the real components, icons and tokens, then validates what they write. It's open source under the MIT license, and the code is [on GitHub](https://github.com/iambriansreed/ptrn).",
                 "If you're building a design system, or you need someone who has, I'd like to talk. [me@iambrian.com](mailto:me@iambrian.com)",
                 'Built with [Jessica McIntosh](https://www.linkedin.com/in/jessica-mcintosh-hello) and the BSPK engineering and design teams at Anywhere.',
             ],

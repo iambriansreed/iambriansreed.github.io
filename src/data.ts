@@ -105,7 +105,7 @@ export type Project = {
     thumbnail?: string;
     // A variant for the light theme. With one set, the card carries both as
     // data attributes and client.ts picks the one matching data-theme; without
-    // it, `thumbnail` is used in both themes (BSPK, whose card is a screenshot).
+    // it, `thumbnail` is used in both themes (ptrn and BSPK).
     thumbnailLight?: string;
     // Spans two grid columns on screens wide enough for more than one.
     wide?: boolean;
@@ -518,6 +518,34 @@ const data: SiteData = {
 
     projects: [
         {
+            title: 'ptrn',
+            url: 'https://ptrn.iambrian.com',
+            // The docs site's share image (docs/assets/share.jpg in the ptrn
+            // repo), resized. Its text survives the wide card's 16 / 7 crop.
+            thumbnail: 'projects/ptrn.jpg',
+            wide: true,
+            description:
+                'An open-source design system your AI coding tools can use correctly. React components and framework-free Web Components on the U.S. Web Design System, with an MCP server that hands an assistant the real component API and checks the code it writes. Built from BSPK, my earlier system.',
+            category: 'Design Systems',
+            skills: ['React', 'Web Components', 'MCP', 'Accessibility'],
+            sources: [
+                {
+                    title: 'Live docs',
+                    url: 'https://ptrn.iambrian.com',
+                },
+                {
+                    title: 'Source',
+                    url: 'https://github.com/iambriansreed/ptrn',
+                },
+                {
+                    title: 'npm',
+                    url: 'https://www.npmjs.com/package/@ptrn/react',
+                },
+            ],
+        },
+        {
+            // Kept small beside ptrn, which is built from it. The Angular docs
+            // and both repos are linked from the case study.
             title: 'BSPK',
             // The write-up at src/bspk. The docs sites and GitHub links are the
             // forks under iambrian.com and iambriansreed, not the Anywhere
@@ -527,9 +555,8 @@ const data: SiteData = {
             // The share image for /bspk is public/bspk-figures/bspk-banner-*.png,
             // not a card thumbnail.
             thumbnail: 'projects/bspk.svg',
-            wide: true,
             description:
-                "Anywhere Real Estate's design system, built from zero for all of its brands. React and Angular libraries share one set of stylesheets, and it became the company's first open-source project.",
+                "The system ptrn grew out of: Anywhere Real Estate's design system, built from zero for ten brands, and the company's first open-source project.",
             category: 'Design Systems',
             skills: ['React', 'Angular', 'TypeScript', 'Accessibility'],
             sources: [
@@ -541,18 +568,6 @@ const data: SiteData = {
                 {
                     title: 'Live docs',
                     url: 'https://bspk.iambrian.com',
-                },
-                {
-                    title: 'Angular docs',
-                    url: 'https://ngx.bspk.iambrian.com',
-                },
-                {
-                    title: 'React code',
-                    url: 'https://github.com/iambriansreed/bspk-ui',
-                },
-                {
-                    title: 'Angular code',
-                    url: 'https://github.com/iambriansreed/bspk-ui-ngx',
                 },
             ],
         },

@@ -644,8 +644,12 @@ export function Page(): Skrapa.Page {
                         </h1>
                         <p class="hero-lede">{summary}</p>
                         <p class="hero-links">
-                            <a href="/bspk/">
-                                BSPK, the case study {arrowIcon}
+                            <a
+                                href="https://ptrn.iambrian.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                ptrn, the design system {arrowIcon}
                             </a>
                             <a
                                 href="/resume"
@@ -676,9 +680,9 @@ export function Page(): Skrapa.Page {
                             <span class="eyebrow">01 · Work</span>
                             <h2 class="section-title">Systems</h2>
                             <p class="section-lead">
-                                A design system for ten brands, the tool that
-                                builds this page, and a few things built on my
-                                own time.
+                                A design system that AI tools can build with,
+                                the one it grew out of, the tool that builds
+                                this page, and a few smaller things.
                             </p>
                         </div>
                         <div class="proj-grid">
